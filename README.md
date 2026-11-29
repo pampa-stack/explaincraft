@@ -1,3 +1,5 @@
+<p align="center"><img src="docs/explaincraft-icon-512.png" width="128" height="128" alt="ExplainCraft icon"></p>
+
 # DeepWiki-Open (Grok-Wiki)
 
 <img width="1536" height="1024" alt="grok-wiki" src="https://github.com/user-attachments/assets/1f569784-d1c8-479d-9a99-d3ef4ad3ec84" />
